@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/itchyny/gojq v0.12.21
 	github.com/lburgazzoli/gomega-matchers v0.7.0
-	github.com/onsi/gomega v1.47.5
+	github.com/onsi/gomega v1.47.6
 	gopkg.in/yaml.v3 v3.0.1
 	k8s.io/apimachinery v0.38.0
 	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
